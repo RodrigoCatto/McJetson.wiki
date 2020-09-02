@@ -1,2 +1,2 @@
-# Part 2 | Manual Control
+# Manual Control
 * Video will come soon!
