@@ -1,3 +1,3 @@
-# Part 4 | Localization
+# Localization
 
 * Video will come soon!
