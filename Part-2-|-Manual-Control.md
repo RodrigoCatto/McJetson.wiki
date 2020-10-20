@@ -1,5 +1,5 @@
 # Manual Control
-* Video will come soon!
+* [Building an Autonomous RC Car | Part 2](https://www.youtube.com/watch?v=Bf7kSNWbcrU)
 
 ### 1. Install VESC Package:
 This allows Jetson Nano to communicate with the VESC via Serial and send/receive data.
