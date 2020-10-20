@@ -7,7 +7,7 @@ In order to show all the steps that I took for this project, I created 5 videos 
 * [Building an Autonomous RC Car | Part 1](https://www.youtube.com/watch?v=tFP9U9C-gqY)
 
 **Part 2 | Manual Control**
-* Video will come soon!
+* [Building an Autonomous RC Car | Part 2](https://www.youtube.com/watch?v=Bf7kSNWbcrU)
 
 **Part 3 | Odometry & Mapping**
 * Video will come soon!
