@@ -1,6 +1,12 @@
 # Manual Control
 * [Building an Autonomous RC Car | Part 2](https://www.youtube.com/watch?v=Bf7kSNWbcrU)
 
+### 1. Install ROS:
+Jsetson Nano Hacks provides a repository on how to install ROS with the Jetson Nano board.
+> * [ROS Installation](https://github.com/JetsonHacksNano/installROS)
+
+`<addr>` git clone https://github.com/JetsonHacksNano/installROS.git
+
 ### 1. Install VESC Package:
 This allows Jetson Nano to communicate with the VESC via Serial and send/receive data.
 > * [VESC Installation](https://github.com/RodrigoCatto/McJetson/blob/master/Install%20Scripts/vesc_install.sh)
