@@ -7,8 +7,10 @@ In order to show all the steps that I took for this project, I created 5 videos 
 * System Overview
 * Material List
 
-**Part 2 | Manual Control**
-* [Building an Autonomous RC Car | Part 2](https://github.com/RodrigoCatto/McJetson/wiki/Part-2-%7C-Manual-Control)
+**[Part 2 | Manual Control](https://github.com/RodrigoCatto/McJetson/wiki/Part-2-%7C-Manual-Control)**
+* Install ROS
+* Install VESC Pkg
+* Install Teleop Twist Joy
 
 **Part 3 | Odometry & Mapping**
 * Video will come soon!
