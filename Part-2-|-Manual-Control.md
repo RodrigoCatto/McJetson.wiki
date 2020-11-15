@@ -5,10 +5,10 @@
 Jsetson Nano Hacks provides a repository on how to install ROS with the Jetson Nano board.
 > * [ROS Installation](https://github.com/JetsonHacksNano/installROS)
 
-`$ git clone https://github.com/JetsonHacksNano/installROS.git` 
-`$ cd installROS`
-`$ ./installROS.sh -p ros-melodic-desktop-full`
-`$ ./setupCatkinWorkspace.sh`
+`$ git clone https://github.com/JetsonHacksNano/installROS.git 
+$ cd installROS
+$ ./installROS.sh -p ros-melodic-desktop-full
+$ ./setupCatkinWorkspace.sh`
 
 ### 1. Install VESC Package:
 This allows Jetson Nano to communicate with the VESC via Serial and send/receive data.
