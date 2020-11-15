@@ -7,7 +7,7 @@ In order to show all the steps that I took for this project, I created 5 videos 
 * [Building an Autonomous RC Car | Part 1](https://github.com/RodrigoCatto/McJetson/wiki/Part-1-%7C-Overview)
 
 **Part 2 | Manual Control**
-* [Building an Autonomous RC Car | Part 2](https://www.youtube.com/watch?v=Bf7kSNWbcrU)
+* [Building an Autonomous RC Car | Part 2](https://github.com/RodrigoCatto/McJetson/wiki/Part-2-%7C-Manual-Control)
 
 **Part 3 | Odometry & Mapping**
 * Video will come soon!
